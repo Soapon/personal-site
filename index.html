@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soap</title>
+  <meta name="description" content="Soap's personal site: projects in quantum computing and software, writing, and résumé.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Soap</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="writing/index.html">Writing</a>
+        <a href="resume.html">Résumé</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="hero">
+      <p class="eyebrow">Hello, I'm Soap</p>
+      <h1>I build things at the edge of quantum computing and software.</h1>
+      <p class="lede">
+        Lately that has meant a cassette deck whose tape is a quantum state, a simulation of
+        quantum key distribution over noisy fiber, and a tool that helps triage rare diseases.
+      </p>
+    </div>
+
+    <section id="about">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <p>
+        <span class="todo">Placeholder: two or three sentences about you. Where you study, what
+        you're curious about, and what you do when you're not coding.</span>
+      </p>
+      <p>
+        I like projects where the physics is honest and the result is something you can hear,
+        see or use. Most of my work is in Python, with Qiskit for the quantum parts.
+      </p>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <a href="https://github.com/Soapon">All on GitHub →</a>
+      </div>
+      <ul class="projects">
+        <li class="project">
+          <h3><a href="https://github.com/Soapon/qassette">qassette</a></h3>
+          <p>
+            A cassette deck where the tape is a quantum state. It records audio into qubit
+            amplitudes, runs effects as quantum gates, stores frames in a simulated quantum
+            memory, and plays the music back from raw measurement shots. Built in 48 hours
+            for the Qollab quantum hackathon.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Qiskit</li>
+            <li>Audio</li>
+            <li>Hackathon</li>
+          </ul>
+        </li>
+        <li class="project">
+          <h3><a href="https://github.com/Soapon/BB84-Simulation-w-Noise">BB84 with noise</a></h3>
+          <p>
+            An end-to-end simulation of the BB84 quantum key distribution protocol, modelling
+            photon generation, fiber transmission and detection under realistic noise. The
+            code behind a research paper written through ASDRP.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Qiskit</li>
+            <li>Cryptography</li>
+            <li>Research</li>
+          </ul>
+        </li>
+        <li class="project">
+          <h3><a href="https://github.com/Soapon/NightHacks2026">ZEBRA</a></h3>
+          <p>
+            Rare-disease triage that asks the next best question. It turns messy referral
+            notes into phenotype terms, ranks 12,935 rare diseases against them, and picks
+            the question that would narrow the list fastest.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Health</li>
+            <li>Information theory</li>
+            <li>Hackathon</li>
+          </ul>
+        </li>
+        <li class="project">
+          <h3><a href="https://github.com/Soapon/ROBOT-UPRISING">Robot Uprising</a></h3>
+          <p>
+            An arcade shooter with hearts, power-ups and waves of robot drones, built with
+            Python Arcade.
+          </p>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Game</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section id="writing">
+      <div class="section-head">
+        <h2>Writing</h2>
+        <a href="writing/index.html">All posts →</a>
+      </div>
+      <ul class="rows">
+        <li>
+          <a href="writing/hello-world.html">Hello, world</a>
+          <span class="meta">Dec 2026</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+      </div>
+      <p>The best place to find me is GitHub.</p>
+      <ul class="rows">
+        <li>
+          <a href="https://github.com/Soapon">GitHub</a>
+          <span class="meta">@Soapon</span>
+        </li>
+        <li>
+          <span class="todo">Placeholder: email, LinkedIn or anything else you want listed</span>
+          <span class="meta">to add</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span data-year>2026</span> Soap</div>
+  </footer>
+</body>
+</html>
