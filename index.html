@@ -2,9 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Soap</title>
-  <meta name="description" content="Soap's personal site: projects in quantum computing and software, writing, and résumé.">
+  <title>Sophia Ren</title>
+  <meta name="description" content="Sophia Ren, physics and computer science at Stanford. Publications, research experience and projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Walter+Turncoat&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js"></script>
 </head>
@@ -13,137 +17,253 @@
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Soap</a>
+      <a class="brand" href="index.html">Sophia Ren</a>
       <nav class="nav" aria-label="Main">
-        <a href="index.html#projects">Projects</a>
-        <a href="writing/index.html">Writing</a>
-        <a href="resume.html">Résumé</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#work">Work</a>
         <a href="index.html#contact">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Switch theme">☾</button>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="wrap">
-    <div class="hero">
-      <p class="eyebrow">Hello, I'm Soap</p>
-      <h1>I build things at the edge of quantum computing and software.</h1>
-      <p class="lede">
-        Lately that has meant a cassette deck whose tape is a quantum state, a simulation of
-        quantum key distribution over noisy fiber, and a tool that helps triage rare diseases.
-      </p>
+  <main id="main">
+    <!-- ============ Intro ============ -->
+    <div id="about" class="hero wrap">
+      <canvas class="hero-waves" aria-hidden="true"></canvas>
+      <div class="hero-body">
+        <div class="hero-text">
+          <h1>Sophia Ren</h1>
+          <p class="hero-sub">Stanford Physics, CS</p>
+          <p class="lede">
+            I'm a physics and computer science student at Stanford, working on low-temperature
+            measurements of quantum dot devices in the Goldhaber-Gordon Group. Before that I
+            did first-principles research on topological insulators and superconductors, and
+            led a team simulating quantum key distribution over noisy fiber.
+          </p>
+        </div>
+        <!-- Save your photo in this folder as photo.jpg and it appears here. -->
+        <figure class="hero-photo">
+          <span class="hero-photo-empty">Your photo<br>(add photo.jpg)</span>
+          <img src="photo.jpg" alt="Portrait of Sophia Ren" onerror="this.remove()">
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#work" aria-label="Scroll down to my work">
+        <svg class="arrow" viewBox="0 0 28 36" width="36" height="46" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <defs>
+            <filter id="rough" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/>
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6"/>
+            </filter>
+          </defs>
+          <g filter="url(#rough)">
+            <path d="M14 3.400c1.300 4.700-1.200 9.800.2 15.200.9 4.100-.9 8.300-.1 12.900"/>
+            <path d="M4.600 21c3.300 2.500 6.300 6.300 9.400 10.900"/>
+            <path d="M14.300 31.600c2.300-4.300 5.400-7.400 9.200-10.900"/>
+          </g>
+        </svg>
+      </a>
     </div>
 
-    <section id="about">
-      <div class="section-head">
-        <h2>About</h2>
+    <!-- ============ Work (tabs) ============ -->
+    <section id="work" class="wrap">
+      <div class="tabs" role="tablist" aria-label="Work">
+        <button class="tab" role="tab" id="tab-publications" aria-controls="publications" aria-selected="true" type="button">Publications</button>
+        <button class="tab" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" type="button" tabindex="-1">Experience</button>
+        <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" type="button" tabindex="-1">Projects</button>
+        <span class="tab-indicator" aria-hidden="true"></span>
       </div>
-      <p>
-        <span class="todo">Placeholder: two or three sentences about you. Where you study, what
-        you're curious about, and what you do when you're not coding.</span>
-      </p>
-      <p>
-        I like projects where the physics is honest and the result is something you can hear,
-        see or use. Most of my work is in Python, with Qiskit for the quantum parts.
-      </p>
+
+      <!-- Publications -->
+      <div class="panel" role="tabpanel" id="publications" aria-labelledby="tab-publications" tabindex="0">
+        <h2 class="panel-title">Publications</h2>
+        <ol class="pubs">
+          <li class="pub">
+            <h3><a href="https://doi.org/10.1039/D5MA00951K">First principles study of transition-metal doped GaBiCl monolayers as magnetic topological insulators</a></h3>
+            <p class="pub-authors"><strong>S. Ren</strong>, X. Luo</p>
+            <p class="pub-venue">Materials Advances 6, 8520–8528 · 2025</p>
+            <p class="pub-links"><a href="https://doi.org/10.1039/D5MA00951K">Read the paper ↗</a></p>
+          </li>
+          <li class="pub">
+            <h3><a href="https://doi.org/10.1088/1402-4896/ae79e4">Simulating BB84 protocol with noise in quantum key distribution systems using IBM Qiskit</a></h3>
+            <p class="pub-authors">A. Das*, <strong>S. Ren</strong>*, et al. <span class="muted">(*equal contribution, ordered alphabetically)</span></p>
+            <p class="pub-venue">Physica Scripta · 2026</p>
+            <p class="pub-links"><a href="https://doi.org/10.1088/1402-4896/ae79e4">Read the paper ↗</a> <a href="https://github.com/Soapon/BB84-Simulation-w-Noise">Code ↗</a></p>
+          </li>
+          <li class="pub">
+            <h3><a href="https://doi.org/10.1039/D5RA06727H">First-principles calculations of electronic and possible topological properties of 2D high-Tc superconductors NbCoS, NbCuS, and PtN</a></h3>
+            <p class="pub-authors">H. Lu, <strong>S. Ren</strong>, X. Luo</p>
+            <p class="pub-venue">RSC Advances 15, 39477–39484 · 2025</p>
+            <p class="pub-links"><a href="https://doi.org/10.1039/D5RA06727H">Read the paper ↗</a></p>
+          </li>
+          <li class="pub">
+            <h3>Python-based architectural framework of end-to-end BB84 noise simulation</h3>
+            <p class="pub-authors">A. Das*, <strong>S. Ren</strong>*, et al. <span class="muted">(*equal contribution, ordered alphabetically)</span></p>
+            <p class="pub-venue">Proceedings of IEEE IEMCON 2025 · October 2025</p>
+            <p class="pub-summary">Best Presenter Award, IEEE IEMCON 2025.</p>
+          </li>
+          <li class="pub">
+            <h3>Quantum dots in noise-resistant quantum key distribution systems</h3>
+            <p class="pub-authors">P. Saravanapriyan, S. Li, P. Samal, <strong>S. Ren</strong>, et al.</p>
+            <p class="pub-venue">SCCUR 2024, Abstract 1389 · November 2024</p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Experience -->
+      <div class="panel" role="tabpanel" id="experience" aria-labelledby="tab-experience" tabindex="0">
+        <h2 class="panel-title">Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="entry-head">
+              <h3>Stanford University, Goldhaber-Gordon Group</h3>
+              <span class="meta">Nov 2026 – Present</span>
+            </div>
+            <p class="role">Part-Time Researcher · Stanford, CA</p>
+            <p class="summary">Designing a low-cost cryogenic measurement probe for quantum dot transport experiments, targeting a quarter of the cost of the group's existing probes, and building an automated, fully digitized measurement system with custom electronics and Python instrument control.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>Poth Labs</h3>
+              <span class="meta">Aug – Sep 2026</span>
+            </div>
+            <p class="role">Forward Deployed Engineer Intern · Remote</p>
+            <p class="summary">Built a survey delivery pipeline connecting Poth's AI research platform to Qualtrics, automating survey creation, distribution and response ingestion so enterprise customers could collect feedback inside their own vetted survey infrastructure.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>Armed Forces Radiobiology Research Institute (AFRRI)</h3>
+              <span class="meta">Feb – Mar 2026</span>
+            </div>
+            <p class="role">Research Intern · Bethesda, MD</p>
+            <p class="summary">Ran a cesium toxicity study evaluating new treatments for radiation injury and heavy metal poisoning, analysed 20+ biological samples a day, and optimized molecularly imprinted polymer formulations for cesium removal.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>National Graphene Research and Development Center</h3>
+              <span class="meta">Jul 2022 – Jan 2026</span>
+            </div>
+            <p class="role">Computational Physics Researcher · Remote</p>
+            <p class="summary">Led first-principles (DFT) research on topological insulators and high-Tc superconductors, resulting in two peer-reviewed publications. Wrote the group's onboarding manual for VASP and Abinit workflows and led six technical workshops for new students.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>Aspiring Scholars Directed Research Program (ASDRP)</h3>
+              <span class="meta">Jan 2024 – Jan 2026</span>
+            </div>
+            <p class="role">Team Lead &amp; Researcher, Quantum Cryptography Group · Remote</p>
+            <p class="summary">Led a team of seven building a Python end-to-end simulation of BB84 quantum key distribution under realistic fiber-optic noise. Co-first-authored the conference paper and earned the Best Presenter Award at IEEE IEMCON 2025.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>UNIFUN Inc.</h3>
+              <span class="meta">Aug 2023 – Aug 2025</span>
+            </div>
+            <p class="role">Software Engineering Intern · Remote</p>
+            <p class="summary">Developed and deployed four production app interfaces across iOS (Objective-C) and cross-platform (C#) environments, and built a TensorFlow recommendation engine to personalize educational content.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>U.S. House Committee on Small Business</h3>
+              <span class="meta">Jan – Feb &amp; Jul – Aug 2025</span>
+            </div>
+            <p class="role">Legislative Intern · Washington, DC</p>
+            <p class="summary">Researched and drafted legislative memos on entrepreneurship, access to capital and small business resilience, and gathered stakeholder input from congressional offices and small business associations.</p>
+          </li>
+          <li>
+            <div class="entry-head">
+              <h3>The Madeira School</h3>
+              <span class="meta">Sep – Oct 2024</span>
+            </div>
+            <p class="role">Physics Teaching Assistant · McLean, VA</p>
+            <p class="summary">Ran problem-solving sessions reinforcing core physics concepts in the classroom.</p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Projects -->
+      <div class="panel" role="tabpanel" id="projects" aria-labelledby="tab-projects" tabindex="0">
+        <h2 class="panel-title">Projects</h2>
+        <ul class="projects">
+          <li class="project">
+            <h3><a href="https://github.com/Soapon/BB84-Simulation-w-Noise">BB84 Simulation w/ Noise</a></h3>
+            <p>
+              The code behind our Physica Scripta paper: an end-to-end simulation of BB84 quantum key distribution, modelling photon generation, fiber transmission and detection under realistic noise.
+            </p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Qiskit</li>
+              <li>Cryptography</li>
+              <li>Research</li>
+            </ul>
+          </li>
+          <li class="project">
+            <h3>S2 Mind</h3>
+            <p>
+              A mobile mental health app I founded and lead, now serving 1000+ users in 10+ countries. It pairs an AI-powered adaptive journaling engine built on interpersonal psychotherapy principles with location-aware resource recommendations.
+            </p>
+            <ul class="tags">
+              <li>Founder</li>
+              <li>Mobile</li>
+              <li>AI</li>
+              <li>2023 – Present</li>
+            </ul>
+          </li>
+          <li class="project">
+            <h3>Duck's Science</h3>
+            <p>
+              A multilingual science book series I write and publish, making rigorous STEM concepts accessible to K-12 readers. It reached Top 3 best-seller status in six Kindle categories.
+            </p>
+            <ul class="tags">
+              <li>Founder</li>
+              <li>Author</li>
+              <li>STEM education</li>
+              <li>2022 – Present</li>
+            </ul>
+          </li>
+          <li class="project">
+            <h3><a href="https://github.com/Soapon/qassette">qassette</a></h3>
+            <p>
+              A cassette deck where the tape is a quantum state. It records audio into qubit amplitudes, runs effects as quantum gates, stores frames in a simulated quantum memory, and plays the music back from raw measurement shots. Built in 48 hours for the Qollab quantum hackathon.
+            </p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Qiskit</li>
+              <li>Audio</li>
+              <li>Hackathon</li>
+            </ul>
+          </li>
+          <li class="project">
+            <h3><a href="https://github.com/Soapon/NightHacks2026">ZEBRA</a></h3>
+            <p>
+              Rare-disease triage that asks the next best question. It turns messy referral notes into phenotype terms, ranks 12,935 rare diseases against them, and picks the question that would narrow the list fastest.
+            </p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Health</li>
+              <li>Information theory</li>
+              <li>Hackathon</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="projects">
-      <div class="section-head">
-        <h2>Projects</h2>
-        <a href="https://github.com/Soapon">All on GitHub →</a>
-      </div>
-      <ul class="projects">
-        <li class="project">
-          <h3><a href="https://github.com/Soapon/qassette">qassette</a></h3>
-          <p>
-            A cassette deck where the tape is a quantum state. It records audio into qubit
-            amplitudes, runs effects as quantum gates, stores frames in a simulated quantum
-            memory, and plays the music back from raw measurement shots. Built in 48 hours
-            for the Qollab quantum hackathon.
-          </p>
-          <ul class="tags">
-            <li>Python</li>
-            <li>Qiskit</li>
-            <li>Audio</li>
-            <li>Hackathon</li>
-          </ul>
-        </li>
-        <li class="project">
-          <h3><a href="https://github.com/Soapon/BB84-Simulation-w-Noise">BB84 with noise</a></h3>
-          <p>
-            An end-to-end simulation of the BB84 quantum key distribution protocol, modelling
-            photon generation, fiber transmission and detection under realistic noise. The
-            code behind a research paper written through ASDRP.
-          </p>
-          <ul class="tags">
-            <li>Python</li>
-            <li>Qiskit</li>
-            <li>Cryptography</li>
-            <li>Research</li>
-          </ul>
-        </li>
-        <li class="project">
-          <h3><a href="https://github.com/Soapon/NightHacks2026">ZEBRA</a></h3>
-          <p>
-            Rare-disease triage that asks the next best question. It turns messy referral
-            notes into phenotype terms, ranks 12,935 rare diseases against them, and picks
-            the question that would narrow the list fastest.
-          </p>
-          <ul class="tags">
-            <li>Python</li>
-            <li>Health</li>
-            <li>Information theory</li>
-            <li>Hackathon</li>
-          </ul>
-        </li>
-        <li class="project">
-          <h3><a href="https://github.com/Soapon/ROBOT-UPRISING">Robot Uprising</a></h3>
-          <p>
-            An arcade shooter with hearts, power-ups and waves of robot drones, built with
-            Python Arcade.
-          </p>
-          <ul class="tags">
-            <li>Python</li>
-            <li>Game</li>
-          </ul>
-        </li>
-      </ul>
-    </section>
-
-    <section id="writing">
-      <div class="section-head">
-        <h2>Writing</h2>
-        <a href="writing/index.html">All posts →</a>
-      </div>
-      <ul class="rows">
-        <li>
-          <a href="writing/hello-world.html">Hello, world</a>
-          <span class="meta">Dec 2026</span>
-        </li>
-      </ul>
-    </section>
-
-    <section id="contact">
-      <div class="section-head">
-        <h2>Contact</h2>
-      </div>
-      <p>The best place to find me is GitHub.</p>
-      <ul class="rows">
-        <li>
-          <a href="https://github.com/Soapon">GitHub</a>
-          <span class="meta">@Soapon</span>
-        </li>
-        <li>
-          <span class="todo">Placeholder: email, LinkedIn or anything else you want listed</span>
-          <span class="meta">to add</span>
-        </li>
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="wrap contact">
+      <h2 class="contact-title reveal">Get in Touch!</h2>
+      <ul class="contact-links reveal">
+        <li><a href="mailto:sopren@stanford.edu">Email</a></li>
+        <li><a href="https://github.com/Soapon">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sophia-r-36254a2aa/">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=f0XIyQYAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a></li>
+        <li><a href="https://x.com/SophiaRen_">X</a></li>
+        <li><a href="resume.pdf" download="Sophia-Ren-CV.pdf">Résumé (PDF) ↓</a></li>
       </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">© <span data-year>2026</span> Soap</div>
+    <div class="wrap">© <span data-year>2026</span> Sophia Ren</div>
   </footer>
 </body>
 </html>
