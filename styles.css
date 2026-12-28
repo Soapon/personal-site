@@ -1073,20 +1073,8 @@ main {
   margin: 0;
 }
 
-/* Experience tab is set in Times New Roman throughout. */
-#experience,
-#experience h3,
-#experience .role,
-#experience .summary,
+/* Experience dates and locations are set in Times New Roman. */
 #experience .meta {
   font-family: "Times New Roman", Times, serif;
-}
-
-#experience .meta {
   font-size: 0.95rem;
-}
-
-#experience .role,
-#experience .summary {
-  font-size: 1.05rem;
 }
