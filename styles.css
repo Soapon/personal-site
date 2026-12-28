@@ -1083,3 +1083,27 @@ main {
 .hero {
   padding-bottom: clamp(2.5rem, 10vh, 6.5rem);
 }
+
+/* Duck logo beside the name in the header. */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.brand-logo {
+  width: 2rem;
+  height: 2rem;
+  flex: none;
+}
+
+@media (max-width: 30rem) {
+  .brand {
+    gap: 0.35rem;
+  }
+
+  .brand-logo {
+    width: 1.3rem;
+    height: 1.3rem;
+  }
+}
