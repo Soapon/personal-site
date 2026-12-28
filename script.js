@@ -66,6 +66,21 @@
       window.addEventListener("load", jump);
     }
 
+    // Keep the underline lined up with the selected tab whenever the tab sizes
+    // change: window resize, browser zoom, or fonts finishing loading.
+    function realign() {
+      var current = list.querySelector('[role="tab"][aria-selected="true"]');
+      if (current) moveIndicator(current);
+    }
+    window.addEventListener("resize", realign);
+    window.addEventListener("load", realign);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
+    if ("ResizeObserver" in window) {
+      var watcher = new ResizeObserver(realign);
+      watcher.observe(list);
+      tabs.forEach(function (t) { watcher.observe(t); });
+    }
+
     window.addEventListener("hashchange", function () {
       var tab = tabForHash();
       if (tab) {
