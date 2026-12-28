@@ -1061,3 +1061,30 @@ main {
 .tabs {
   box-shadow: -1rem 0 0 var(--bg), 1rem 0 0 var(--bg);
 }
+
+/* Role on the left, location on the right, directly under the date. */
+.timeline .role-row {
+  margin: 0.15rem 0 0.4rem;
+}
+
+.timeline .role-row .role {
+  margin: 0;
+}
+
+/* Experience tab is set in Times New Roman throughout. */
+#experience,
+#experience h3,
+#experience .role,
+#experience .summary,
+#experience .meta {
+  font-family: "Times New Roman", Times, serif;
+}
+
+#experience .meta {
+  font-size: 0.95rem;
+}
+
+#experience .role,
+#experience .summary {
+  font-size: 1.05rem;
+}
