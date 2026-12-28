@@ -1055,3 +1055,9 @@ main {
 .pub-authors strong {
   font-weight: 600;
 }
+
+/* The timeline dots sit just left of the text column, so widen the sticky tab
+   bar's backing sideways to hide them as they scroll underneath. */
+.tabs {
+  box-shadow: -1rem 0 0 var(--bg), 1rem 0 0 var(--bg);
+}
