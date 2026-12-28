@@ -201,11 +201,15 @@
     });
     window.addEventListener("load", resize);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(resize);
-    hero.addEventListener("pointermove", function (e) {
+    // Listen on the whole window: the intro is narrower than the page, so its own
+    // pointer events stop at its side margins while the waves run edge to edge.
+    window.addEventListener("pointermove", function (e) {
       if (e.pointerType === "touch") return;
-      target = e.clientX / window.innerWidth;
+      var box = hero.getBoundingClientRect();
+      var inside = e.clientY >= box.top && e.clientY <= box.bottom;
+      target = inside ? e.clientX / window.innerWidth : null;
     });
-    hero.addEventListener("pointerleave", function () {
+    document.documentElement.addEventListener("pointerleave", function () {
       target = null;
     });
 
