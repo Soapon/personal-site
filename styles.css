@@ -1078,3 +1078,8 @@ main {
   font-family: "Times New Roman", Times, serif;
   font-size: 0.95rem;
 }
+
+/* Nudge the intro up a little so it reads as centred on the screen. */
+.hero {
+  padding-bottom: clamp(2.5rem, 10vh, 6.5rem);
+}
